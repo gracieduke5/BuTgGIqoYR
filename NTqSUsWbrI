@@ -1,0 +1,16 @@
+```python
+import random
+
+def generate_random_list():
+    random_list = [random.randint(1, 100) for _ in range(10)]
+    return random_list
+
+def get_average_of_list(lst):
+    return sum(lst) / len(lst)
+
+if __name__ == "__main__":
+    random_numbers = generate_random_list()
+    average = get_average_of_list(random_numbers)
+    print("Random numbers:", random_numbers)
+    print("Average:", average)
+```
